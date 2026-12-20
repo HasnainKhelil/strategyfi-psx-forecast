@@ -56,3 +56,7 @@ The multi market StrategyFi desktop and Android app is in [strategyfi-main-forec
 ## Contributing, security, license
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md). Project source is MIT licensed. Upstream Kronos and Lightweight Charts license notices are retained in their respective folders and summarized in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+### Session calendar
+
+Daily and intraday projections skip closures in the [PSX 2026 calendar](https://www.psx.com.pk/psx/exchange/general/calendar-holidays%2B), including 23 March. Lunar dates can change. Other years use weekday patterns and trigger a warning. Weekly and monthly labels represent periods. Special notices override this snapshot. For example, if a shortened session ends at noon, later projected slots are invalid. Check [trading hours](https://www.psx.com.pk/psx/exchange/general/trading-hours) and exchange notices.
