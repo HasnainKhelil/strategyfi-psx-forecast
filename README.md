@@ -1,5 +1,7 @@
 # StrategyFi PSX Forecast
 
+[Android download and checksum](https://github.com/HasnainKhelil/strategyfi-psx-forecast/releases/latest) · [User guide](docs/Home.md) · [Discussions](https://github.com/HasnainKhelil/strategyfi-psx-forecast/discussions)
+
 A local desktop and Android app for exploring Pakistan Stock Exchange candle forecasts. The app uses public PSX daily history and can fetch intraday history from the SCS Trade chart feed. CSV import is available as an intraday override.
 
 > **Not financial advice.** Forecasts are uncertain model outputs for research and education. They are not investment recommendations, signals, or guarantees of future prices or returns. Do your own research and consult a qualified professional before making financial decisions.
